@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { useDroppable } from "@dnd-kit/core";
 import {
   ChevronDown,
